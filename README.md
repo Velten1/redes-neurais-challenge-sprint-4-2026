@@ -36,6 +36,10 @@ O backend reuniria uma leitura de telemetria e o contexto cadastral da máquina.
 
 Em um piloto paralelo, o painel poderia apresentar a classificação neural ao lado do score operacional existente, com fonte, horário e versão explícitos. Leituras incompletas teriam o estado **dados insuficientes** para a classificação neural. Esse piloto permitiria medir falsos alertas por hora e comparar o resultado com inspeções confirmadas antes de qualquer uso em decisões de manutenção ou seguro.
 
+## Vídeo da Sprint 4
+
+[AgroGuard — Demonstração de Redes Neurais](https://drive.google.com/file/d/18iNX1qak8xWib8fasijjEv6bZKCow82u/view?usp=sharing)
+
 ## Evidências
 
 - [Notebook histórico executado](AgroGuard-RNA-Sprint2.ipynb)
